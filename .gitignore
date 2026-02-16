@@ -1,0 +1,54 @@
+# Lua compiled files
+*.luac
+luac.out
+
+# LuaRocks
+*.rock
+*.src.rock
+*.zip
+*.tar.gz
+lua_modules/
+.luarocks/
+
+# LuaJIT
+*.bc
+
+# Coverage reports
+luacov.stats.out
+luacov.report.out
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+
+# Build artifacts
+build/
+dist/
+out/
+
+# Dependency directories
+vendor/
+node_modules/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Testing
+.test/
+coverage/
+
+# Codemie
+.codemie/
